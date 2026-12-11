@@ -1,0 +1,4 @@
+﻿  Player.cpp
+D:\.SDLframe\EN0K1\EN0K1\Player.cpp(54,19): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+D:\.SDLframe\EN0K1\EN0K1\Player.cpp(78,19): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+  EN0K1.vcxproj -> D:\.SDLframe\EN0K1\x64\Debug\EN0K1.exe
